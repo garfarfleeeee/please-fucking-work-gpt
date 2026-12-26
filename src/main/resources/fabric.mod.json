@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "garfvisuals",
+  "version": "${version}",
+  "name": "Garf Visuals",
+  "description": "A monochrome client-side visual effects mod.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "gg.garf.visuals.GarfVisualsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
